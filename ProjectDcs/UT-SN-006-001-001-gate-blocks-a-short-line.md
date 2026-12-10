@@ -1,5 +1,7 @@
 # UT-SN-006-001-001 — The gate blocks while a serial is missing
 
+@BABOK Related: UC-SN-001-005, BR-SN-001-005, FR-SN-006-001
+
 **Module:** ksf_FA_SerialNumber
 **Requirement:** FR-SN-006-001
 

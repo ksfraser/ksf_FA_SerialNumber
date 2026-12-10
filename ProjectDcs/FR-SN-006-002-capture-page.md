@@ -47,3 +47,8 @@ FA tree, `start_row`/`end_row` and `start_form`/`end_form` balanced 2/2 and 3/3.
 
 BRs : BR-SN-001-005
 Implements : the UI half of FR-SN-006-001.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-005-enforce-serial-capture-at-picking.md`
+**Tests:** UAT-SN-005

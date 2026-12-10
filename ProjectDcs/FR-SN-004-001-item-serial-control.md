@@ -46,3 +46,8 @@ Rules:
 BRs : BR-SN-001-005
 Implements : `ItemControlRepositoryInterface`, `FaItemControlRepository`,
 InMemory fake, `scan_control` capability.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-005-enforce-serial-capture-at-picking.md`
+**Tests:** UAT-SN-005

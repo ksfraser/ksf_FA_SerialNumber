@@ -37,3 +37,8 @@ only "where is it now" and cannot answer "where was it when it went missing".
 
 Tests : `tests/Unit/SerialNumberServiceTest.php`
 @BABOK Need-tag: SN-DRIFT-DETECT - BABOK 7.3 (integrity: detect out-of-band writes)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-001-track-a-serial-lifecycle.md`
+**Tests:** UAT-SN-001, UT-SN-003-001-001, UT-SN-003-001-002

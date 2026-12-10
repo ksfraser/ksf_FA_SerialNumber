@@ -105,3 +105,8 @@ column, so the schema is installed clean.
 `date('Y-m-d')`, ignoring the service's injected clock. Caught by
 `testAResaleKeepsThePreviousOwnerInTheTrail`; fixed by routing it through a
 `today()` helper so every date in the service honours the injected clock.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-002-retain-serial-ownership-history.md`
+**Tests:** UAT-SN-002, UT-SN-002-001-001, UT-SN-002-001-002

@@ -1,5 +1,7 @@
 # UT-SN-005-002-001 — Serials bind to the delivery at post-write
 
+@BABOK Related: UC-SN-001-005, BR-SN-001-005, FR-SN-005-002
+
 **Module:** ksf_FA_SerialNumber
 **Requirement:** FR-SN-005-002
 

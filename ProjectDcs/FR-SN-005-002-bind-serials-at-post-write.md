@@ -67,3 +67,8 @@ The `db_postwrite` hook wiring is **not** yet written, and neither is the
 `pre_header` redirect that refuses to proceed while a line is short. Until those
 land, capture is enforced only by the picker using the capture service — nothing
 yet blocks the delivery itself.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-005-enforce-serial-capture-at-picking.md`
+**Tests:** UAT-SN-005, UT-SN-005-002-001, UT-SN-006-001-002

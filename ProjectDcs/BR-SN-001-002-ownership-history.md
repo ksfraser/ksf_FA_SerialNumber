@@ -22,3 +22,8 @@ interval against a specific owner.
 
 Not implemented — `0_ksf_serial_numbers.sold_to` is a single mutable column.
 See FR-SN-002-001 for the required design and migration.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-002-retain-serial-ownership-history.md`
+**Tests:** UAT-SN-002, UT-SN-002-001-001, UT-SN-002-001-002

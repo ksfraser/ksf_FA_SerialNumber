@@ -71,3 +71,8 @@ Implements : `CartSerialRequirement`, `DeliverySerialCapture`.
 double-scan within one capture session. Two *different* orders both claiming one
 serial cannot be detected here — only the commit step knows the other document's
 number. That residual gap is stated rather than papered over.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-005-enforce-serial-capture-at-picking.md`
+**Tests:** UAT-SN-005, UT-SN-005-001-001

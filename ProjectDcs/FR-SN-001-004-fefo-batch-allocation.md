@@ -56,3 +56,8 @@ truncated — a silent truncation means the picker discovers it on the floor.
 Tests : `tests/Unit/BatchNumberServiceTest.php`
 @BABOK Need-tag: SN-FEFO - BABOK 7.4 (information analysis: order by expiry)
 @BABOK Need-tag: SN-EMPTY-ACCEPT - BABOK 7.1 (zero qty = declared no-op)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-004-allocate-batch-stock-fefo.md`
+**Tests:** UAT-SN-004

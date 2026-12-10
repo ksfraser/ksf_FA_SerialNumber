@@ -74,3 +74,8 @@ Implemented by `ScanResolution`, `ScanResolver`, `ItemLookupInterface`,
 
 The **capture UI** is not built. The resolver can report that a serial is
 mandatory, but nothing yet acts on it at the point of picking.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-005-enforce-serial-capture-at-picking.md`
+**Tests:** UAT-SN-005, UT-SN-004-002-001

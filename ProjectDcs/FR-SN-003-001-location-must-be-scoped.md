@@ -91,3 +91,8 @@ The **scan resolver** — resolving a scanned code to a serial, an item, or a
 serial's current face — is not built yet. `findByFace()` is the query it needs,
 but the discriminating DTO that separates "ordinary item" / "serialized item,
 serial required" / "serial -> SKU and face" is still to be written.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-001-track-a-serial-lifecycle.md`
+**Tests:** UAT-SN-001, UT-SN-003-001-001, UT-SN-003-001-002

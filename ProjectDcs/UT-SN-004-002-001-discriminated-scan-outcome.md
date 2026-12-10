@@ -1,5 +1,7 @@
 # UT-SN-004-002-001 — A scan resolves to a discriminated outcome
 
+@BABOK Related: UC-SN-001-005, BR-SN-001-005, FR-SN-004-002
+
 **Module:** ksf_FA_SerialNumber
 **Requirement:** FR-SN-004-002
 

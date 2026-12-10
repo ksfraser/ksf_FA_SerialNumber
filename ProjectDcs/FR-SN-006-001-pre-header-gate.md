@@ -75,3 +75,8 @@ Covered by `tests/Unit/DeliverySerialGateTest.php` (13 tests):
 
 BRs : BR-SN-001-005
 UTs : UT-SN-006-001-001
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-005-enforce-serial-capture-at-picking.md`
+**Tests:** UAT-SN-005, UT-SN-006-001-001, UT-SN-006-001-002

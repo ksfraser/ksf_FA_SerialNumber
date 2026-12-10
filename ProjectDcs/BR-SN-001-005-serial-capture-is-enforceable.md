@@ -28,3 +28,8 @@ exists as a capability other modules call rather than as an internal detail.
 - Custom delivery/invoice capture UI: **not implemented**. This is the remaining
   half — the resolver can say "a serial is mandatory", but something has to act
   on that at the point of picking.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-005-enforce-serial-capture-at-picking.md`
+**Tests:** UAT-SN-005, UT-SN-004-002-001, UT-SN-005-001-001, UT-SN-005-002-001, UT-SN-006-001-001, UT-SN-006-001-002

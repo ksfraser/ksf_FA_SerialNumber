@@ -20,3 +20,8 @@ cover — including restarting an extension whose cover has already lapsed.
 ## Implemented by
 
 FR-SN-001-003
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-003-answer-warranty-as-at-a-date.md`
+**Tests:** UAT-SN-003

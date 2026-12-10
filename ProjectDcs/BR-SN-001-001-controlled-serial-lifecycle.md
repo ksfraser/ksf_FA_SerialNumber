@@ -21,3 +21,8 @@ The system **must** enforce, not merely document, the lifecycle
 ## Implemented by
 
 FR-SN-001-001
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-001-track-a-serial-lifecycle.md`
+**Tests:** UAT-SN-001, UT-SN-003-001-001, UT-SN-003-001-002

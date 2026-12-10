@@ -51,3 +51,8 @@ silently disagree with the movement ledger. The lifecycle is therefore
 
 Tests : `tests/Unit/SerialNumberServiceTest.php`
 @BABOK Need-tag: SN-LOUD-REFUSE - BABOK 7.2 (illegal transition must fail loudly)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-001-track-a-serial-lifecycle.md`
+**Tests:** UAT-SN-001

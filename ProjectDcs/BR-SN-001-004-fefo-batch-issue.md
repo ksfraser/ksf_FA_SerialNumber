@@ -23,3 +23,8 @@ must be write-off-able and must not be allocated afterwards.
 ## Implemented by
 
 FR-SN-001-004
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-004-allocate-batch-stock-fefo.md`
+**Tests:** UAT-SN-004

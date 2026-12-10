@@ -51,3 +51,8 @@ another. Cover is therefore a **derived fact** over an interval, and today is
 
 Tests : `tests/Unit/WarrantyServiceTest.php`
 @BABOK Need-tag: SN-DATE-INJECTED - BABOK 7.1 (time is a dependency, not ambient state)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_SerialNumber/ProjectDcs/UC-SN-001-003-answer-warranty-as-at-a-date.md`
+**Tests:** UAT-SN-003

@@ -1,5 +1,7 @@
 # UT-SN-005-001-001 — A serial-controlled line needs one serial per unit
 
+@BABOK Related: UC-SN-001-005, BR-SN-001-005, FR-SN-005-001
+
 **Module:** ksf_FA_SerialNumber
 **Requirement:** FR-SN-005-001
 

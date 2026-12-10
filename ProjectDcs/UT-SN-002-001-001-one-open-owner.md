@@ -1,5 +1,7 @@
 # UT-SN-002-001-001 — A serial never has two open owners
 
+@BABOK Related: UC-SN-001-002, BR-SN-001-002, FR-SN-002-001
+
 **Module:** ksf_FA_SerialNumber
 **Requirement:** FR-SN-002-001
 
